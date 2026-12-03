@@ -1,16 +1,23 @@
 {
-  "issued": "2026-12-02T05:22:14Z",
+  "issued": "2026-12-03T03:04:46Z",
   "channels": {
     "pilot": {
-      "version": "0.5.3",
-      "url": "https://github.com/M4NAVV/peanuts-store-agent-updates/releases/download/v0.5.3/PeanutsStoreAgent-0.5.3.exe",
-      "sha256": "3502475c66ca26987351e089ba37f66acf057ca1f339ef70721f7c27b97afbc9"
+      "version": "0.5.3.1",
+      "url": "https://github.com/M4NAVV/peanuts-store-agent-updates/releases/download/v0.5.3.1/PeanutsStoreAgent-0.5.3.1.exe",
+      "sha256": "a52605b1cf954c947e5171dde6b3dbd16333b090789ff8374a78aa518a165305"
     },
     "stable": {
-      "version": "0.5.3",
-      "url": "https://github.com/M4NAVV/peanuts-store-agent-updates/releases/download/v0.5.3/PeanutsStoreAgent-0.5.3.exe",
-      "sha256": "3502475c66ca26987351e089ba37f66acf057ca1f339ef70721f7c27b97afbc9"
+      "version": "0.5.3.1",
+      "url": "https://github.com/M4NAVV/peanuts-store-agent-updates/releases/download/v0.5.3.1/PeanutsStoreAgent-0.5.3.1.exe",
+      "sha256": "a52605b1cf954c947e5171dde6b3dbd16333b090789ff8374a78aa518a165305"
     }
   },
-  "commands": null
+  "commands": [
+    {
+      "id": "redo-101-2026-12-01",
+      "store": "101_PRFF",
+      "action": "close",
+      "date": "2026-12-01"
+    }
+  ]
 }
