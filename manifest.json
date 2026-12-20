@@ -1,5 +1,5 @@
 {
-  "issued": "2026-12-17T06:33:14Z",
+  "issued": "2026-12-20T06:41:33Z",
   "channels": {
     "pilot": {
       "version": "0.6.7",
@@ -24,6 +24,12 @@
       "store": "6_SCCS",
       "action": "close",
       "date": "2026-12-16"
+    },
+    {
+      "id": "redo-89prcg-2026-12-19",
+      "store": "89_PRCG",
+      "action": "close",
+      "date": "2026-12-19"
     }
   ],
   "pilots": [
