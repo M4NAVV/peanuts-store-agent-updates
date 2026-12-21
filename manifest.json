@@ -1,10 +1,10 @@
 {
-  "issued": "2026-12-21T06:51:31Z",
+  "issued": "2026-12-21T07:06:37Z",
   "channels": {
     "pilot": {
-      "version": "0.6.16",
-      "url": "https://github.com/M4NAVV/peanuts-store-agent-updates/releases/download/v0.6.16/PeanutsStoreAgent-0.6.16.exe",
-      "sha256": "e6e3ee04e85b0c1d7675c1af046645e6f28cb498d8987191d29f7e30ed1ec87c"
+      "version": "0.6.17",
+      "url": "https://github.com/M4NAVV/peanuts-store-agent-updates/releases/download/v0.6.17/PeanutsStoreAgent-0.6.17.exe",
+      "sha256": "07f64067b5ef12a7369a1769b4221052781ec3124aeaeb328a003127f5bc4073"
     },
     "stable": {
       "version": "0.5.8",
