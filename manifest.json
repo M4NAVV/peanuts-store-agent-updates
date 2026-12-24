@@ -1,5 +1,5 @@
 {
-  "issued": "2026-12-22T02:38:23Z",
+  "issued": "2026-12-24T02:21:58Z",
   "channels": {
     "pilot": {
       "version": "0.6.22",
@@ -36,6 +36,18 @@
       "store": "107_PRGK",
       "action": "alterations-reset",
       "date": "2026-12-20"
+    },
+    {
+      "id": "redo-10005-2026-12-01",
+      "store": "10005_PRS2",
+      "action": "close",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "redo-10005-2026-12-09",
+      "store": "10005_PRS2",
+      "action": "close",
+      "date": "2026-12-09"
     }
   ],
   "pilots": [
