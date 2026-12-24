@@ -1,5 +1,5 @@
 {
-  "issued": "2026-12-24T02:31:43Z",
+  "issued": "2026-12-24T04:51:37Z",
   "channels": {
     "pilot": {
       "version": "0.6.22",
@@ -53,6 +53,12 @@
       "store": "74_BGRK",
       "action": "close",
       "date": "2026-12-09"
+    },
+    {
+      "id": "t94-hang-112",
+      "store": "112_PRJN",
+      "action": "test-hang",
+      "date": "2026-12-24"
     }
   ]
 }
