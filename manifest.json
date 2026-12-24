@@ -1,5 +1,5 @@
 {
-  "issued": "2026-12-24T02:27:39Z",
+  "issued": "2026-12-24T02:31:43Z",
   "channels": {
     "pilot": {
       "version": "0.6.22",
@@ -43,14 +43,14 @@
       "date": "2026-12-20"
     },
     {
-      "id": "redo-10005-2026-12-01",
-      "store": "10005_PRS2",
+      "id": "redo-74bgrk-2026-12-01",
+      "store": "74_BGRK",
       "action": "close",
       "date": "2026-12-01"
     },
     {
-      "id": "redo-10005-2026-12-09",
-      "store": "10005_PRS2",
+      "id": "redo-74bgrk-2026-12-09",
+      "store": "74_BGRK",
       "action": "close",
       "date": "2026-12-09"
     }
