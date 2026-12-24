@@ -1,5 +1,5 @@
 {
-  "issued": "2026-12-24T02:21:58Z",
+  "issued": "2026-12-24T02:27:39Z",
   "channels": {
     "pilot": {
       "version": "0.6.22",
@@ -10,6 +10,11 @@
       "version": "0.5.8",
       "url": "https://github.com/M4NAVV/peanuts-store-agent-updates/releases/download/v0.5.8/PeanutsStoreAgent-0.5.8.exe",
       "sha256": "ef08c5fd3744c87ff769a3176089da418bb04eac2121512015a7a59c27d196b8"
+    },
+    "trial": {
+      "version": "0.6.27",
+      "url": "https://github.com/M4NAVV/peanuts-store-agent-updates/releases/download/v0.6.27/PeanutsStoreAgent-0.6.27.exe",
+      "sha256": "fbd23f502f3ac9af3665b971de615f9352ca4435fa826a21b9106dfe1a11c3f7"
     }
   },
   "commands": [
@@ -49,8 +54,5 @@
       "action": "close",
       "date": "2026-12-09"
     }
-  ],
-  "pilots": [
-    "112_PRJN"
   ]
 }
