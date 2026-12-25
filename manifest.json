@@ -1,5 +1,5 @@
 {
-  "issued": "2026-12-24T05:18:26Z",
+  "issued": "2026-12-25T04:50:03Z",
   "channels": {
     "pilot": {
       "version": "0.6.22",
@@ -12,9 +12,9 @@
       "sha256": "ef08c5fd3744c87ff769a3176089da418bb04eac2121512015a7a59c27d196b8"
     },
     "trial": {
-      "version": "0.6.27",
-      "url": "https://github.com/M4NAVV/peanuts-store-agent-updates/releases/download/v0.6.27/PeanutsStoreAgent-0.6.27.exe",
-      "sha256": "fbd23f502f3ac9af3665b971de615f9352ca4435fa826a21b9106dfe1a11c3f7"
+      "version": "0.6.35",
+      "url": "https://github.com/M4NAVV/peanuts-store-agent-updates/releases/download/v0.6.35/PeanutsStoreAgent-0.6.35.exe",
+      "sha256": "03549b65d626806837ed49d9a6db57171a3150b711f3beab2f7effd1f8987825"
     }
   },
   "commands": [
@@ -53,18 +53,6 @@
       "store": "74_BGRK",
       "action": "close",
       "date": "2026-12-09"
-    },
-    {
-      "id": "t94-hang-112",
-      "store": "112_PRJN",
-      "action": "test-hang",
-      "date": "2026-12-24"
-    },
-    {
-      "id": "t94-log-112-1224a",
-      "store": "112_PRJN",
-      "action": "send-log",
-      "date": "2026-12-24"
     }
   ]
 }
