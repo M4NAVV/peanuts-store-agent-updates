@@ -59,6 +59,36 @@
       "store": "109_PRKR",
       "action": "platform-join",
       "date": "2026-12-27"
+    },
+    {
+      "id": "platform-join-110-2026-12-29",
+      "store": "110_PRMG",
+      "action": "platform-join",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "platform-join-113-2026-12-29",
+      "store": "113_PRCM",
+      "action": "platform-join",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "platform-join-114-2026-12-29",
+      "store": "114_PRDR",
+      "action": "platform-join",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "platform-join-58-2026-12-29",
+      "store": "58_PRSG",
+      "action": "platform-join",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "platform-join-10005-2026-12-29",
+      "store": "10005_PRS2",
+      "action": "platform-join",
+      "date": "2026-12-29"
     }
   ],
   "pilots": [
