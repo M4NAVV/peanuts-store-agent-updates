@@ -1,5 +1,5 @@
 {
-  "issued": "2026-12-31T02:33:45Z",
+  "issued": "2026-12-31T10:33:38Z",
   "channels": {
     "pilot": {
       "version": "0.6.35",
@@ -167,6 +167,11 @@
     "89_PRCG",
     "105_PRSC",
     "92_PRMD",
-    "91_PRAT"
+    "91_PRAT",
+    "106_PRDG",
+    "62_SBBB",
+    "64_SBDG",
+    "93_SBGC",
+    "97_PRJH"
   ]
 }
