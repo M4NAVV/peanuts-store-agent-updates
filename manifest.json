@@ -1,5 +1,5 @@
 {
-  "issued": "2026-12-31T10:33:38Z",
+  "issued": "2027-01-01T05:11:59Z",
   "channels": {
     "pilot": {
       "version": "0.6.35",
@@ -149,6 +149,30 @@
       "store": "91_PRAT",
       "action": "platform-join",
       "date": "2026-12-31"
+    },
+    {
+      "id": "platform-join-106-2027-01-01",
+      "store": "106_PRDG",
+      "action": "platform-join",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "platform-join-64-2027-01-01",
+      "store": "64_SBDG",
+      "action": "platform-join",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "platform-join-93-2027-01-01",
+      "store": "93_SBGC",
+      "action": "platform-join",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "platform-join-97-2027-01-01",
+      "store": "97_PRJH",
+      "action": "platform-join",
+      "date": "2027-01-01"
     }
   ],
   "pilots": [
