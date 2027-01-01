@@ -1,5 +1,5 @@
 {
-  "issued": "2027-01-01T05:11:59Z",
+  "issued": "2027-01-01T05:23:20Z",
   "channels": {
     "pilot": {
       "version": "0.6.35",
@@ -171,6 +171,12 @@
     {
       "id": "platform-join-97-2027-01-01",
       "store": "97_PRJH",
+      "action": "platform-join",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "platform-join-62-2027-01-01",
+      "store": "62_SBBB",
       "action": "platform-join",
       "date": "2027-01-01"
     }
