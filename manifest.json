@@ -1,5 +1,5 @@
 {
-  "issued": "2027-01-01T05:23:20Z",
+  "issued": "2027-01-02T02:51:01Z",
   "channels": {
     "pilot": {
       "version": "0.6.35",
@@ -202,6 +202,10 @@
     "62_SBBB",
     "64_SBDG",
     "93_SBGC",
-    "97_PRJH"
+    "97_PRJH",
+    "6_SCCS",
+    "25_BGCS",
+    "42_SBSG",
+    "74_BGRK"
   ]
 }
